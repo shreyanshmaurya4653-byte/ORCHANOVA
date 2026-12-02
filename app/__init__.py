@@ -1,1 +1,0 @@
-"""LabServe application package."""
