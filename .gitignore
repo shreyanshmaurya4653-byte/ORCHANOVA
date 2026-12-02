@@ -1,8 +1,39 @@
-venv/
-.venv/
+# Environment & secrets
 .env
-__pycache__/
-*.pyc
-.pytest_cache/
+.env.*
+!.env.example
+.streamlit/secrets.toml
 
+# Python virtual environments & bytecode
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Testing & coverage
 .pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# Local SQLite / temporary DB files
+*.db
+*.sqlite
+*.sqlite3
+
+# IDEs & OS artifacts
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+logs/
+*.log
